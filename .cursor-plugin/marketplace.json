@@ -1,0 +1,23 @@
+{
+  "name": "haoman",
+  "owner": {
+    "name": "Haoman"
+  },
+  "metadata": {
+    "description": "Haoman coding skills and remote MCP connection."
+  },
+  "plugins": [
+    {
+      "name": "haoman",
+      "source": ".",
+      "description": "Haoman discussion, repository adoption, planning, and Virtual CTO skills with an OAuth-enabled MCP connector.",
+      "version": "0.3.0",
+      "author": {
+        "name": "Haoman"
+      },
+      "homepage": "https://www.haoman.ai",
+      "repository": "https://github.com/adridadou/haoman-kit",
+      "category": "Productivity"
+    }
+  ]
+}

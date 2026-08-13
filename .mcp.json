@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "haoman": {
+      "url": "https://www.haoman.ai/api/mcp/mcp"
+    }
+  }
+}

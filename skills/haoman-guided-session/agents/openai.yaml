@@ -1,0 +1,15 @@
+interface:
+  display_name: "Haoman guided session"
+  short_description: "Think through ideas with Haoman identity + KB via MCP"
+  default_prompt: "Start a Haoman guided session for this idea:"
+
+policy:
+  allow_implicit_invocation: true
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "haoman"
+      description: "Haoman MCP server for discussions, identity, and project KB"
+      transport: "streamable_http"
+      url: "https://www.haoman.ai/api/mcp/mcp"

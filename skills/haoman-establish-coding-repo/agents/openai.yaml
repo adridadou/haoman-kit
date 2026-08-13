@@ -1,0 +1,15 @@
+interface:
+  display_name: "Haoman establish Coding Repo"
+  short_description: "Analyze a local repo and establish it in Haoman"
+  default_prompt: "Use $haoman-establish-coding-repo to analyze this repository locally and establish its Coding Repo Definition with Haoman."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "haoman"
+      description: "Haoman MCP server for Coding Repo adoption and discussion evidence"
+      transport: "streamable_http"
+      url: "https://www.haoman.ai/api/mcp/mcp"
+
+policy:
+  allow_implicit_invocation: true

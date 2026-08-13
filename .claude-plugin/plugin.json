@@ -1,0 +1,18 @@
+{
+  "name": "haoman",
+  "description": "Haoman discussion, repository adoption, planning, and Virtual CTO skills with an OAuth-enabled MCP connector.",
+  "version": "0.3.0",
+  "author": {
+    "name": "Haoman",
+    "url": "https://www.haoman.ai"
+  },
+  "homepage": "https://www.haoman.ai",
+  "repository": "https://github.com/adridadou/haoman-kit",
+  "keywords": [
+    "haoman",
+    "identity",
+    "guided-discussion",
+    "mcp",
+    "rag"
+  ]
+}

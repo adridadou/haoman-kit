@@ -1,0 +1,37 @@
+{
+  "name": "haoman",
+  "version": "0.3.0",
+  "description": "Haoman discussion, repository adoption, planning, and Virtual CTO skills with an OAuth-enabled MCP connector.",
+  "author": {
+    "name": "Haoman",
+    "url": "https://www.haoman.ai"
+  },
+  "repository": "https://github.com/adridadou/haoman-kit",
+  "keywords": [
+    "haoman",
+    "identity",
+    "guided-discussion",
+    "mcp",
+    "rag"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Haoman",
+    "shortDescription": "Discuss and plan with Haoman identity + KB via MCP",
+    "longDescription": "Bundles OAuth-enabled Haoman MCP tools with skills for guided discussions, repository adoption, plan-then-build workflows, and repository-aware Virtual CTO guidance.",
+    "developerName": "Haoman",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Use haoman-guided-session to think through an idea with Haoman.",
+      "Use haoman-plan-then-build to plan a feature with Haoman before coding.",
+      "Use haoman-establish-coding-repo to establish an existing repository in Haoman.",
+      "Use haoman-virtual-cto for repository-aware technical strategy and delivery."
+    ],
+    "brandColor": "#1C1917"
+  }
+}

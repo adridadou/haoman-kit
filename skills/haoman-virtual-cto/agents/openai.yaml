@@ -1,0 +1,4 @@
+interface:
+  display_name: "Haoman Virtual CTO"
+  short_description: "Repository-aware technical strategy and guidance"
+  default_prompt: "Use $haoman-virtual-cto to review this repository and advise me as its Virtual CTO."
